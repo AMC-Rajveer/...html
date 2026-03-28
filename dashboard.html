@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Create Resume</title>
+
+    <style>
+        body {
+
+            font-family: Arial;
+
+            background: #eef1f3;
+
+            text-align: center;
+
+        }
+
+        .box {
+
+            width: 450px;
+
+            margin: 40px auto;
+
+            padding: 20px;
+
+            background: white;
+
+            border-radius: 10px;
+
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+        }
+
+        input,
+
+        textarea {
+
+            width: 90%;
+
+            padding: 10px;
+
+            margin: 10px 0;
+
+            border: 1px solid #ccc;
+
+            border-radius: 5px;
+
+        }
+
+        button {
+
+            width: 95%;
+
+            padding: 10px;
+
+            background: #28a745;
+
+            color: white;
+
+            border: none;
+
+            border-radius: 5px;
+
+            cursor: pointer;
+
+            font-size: 16px;
+
+        }
+
+        button:hover {
+
+            background: #218838;
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <div class = "box">
+        <h2>Create Your Resume</h2>
+
+        <from action = "/resume" methods = "POST" enctype = "multipart/form-data">
+
+            <input type = "file" name = "image" required>
+
+            <input type = "text" name = "fullname" placeholder = "Full Name" required>
+
+            <textarea name = "address" placeholder="Address" required></textarea>
+
+            <input type = "email" name = "email" placeholder="Email" required>
+
+            <input type = "text" name = "mobile" placeholder="Mobile Number" required>
+
+            <textarea name = "skills" placeholder="Skills" required></textarea>
+
+            <button type = "submit">Create Resume</button>
+
+        </from>
+
+        
+    </div>
+
+</body>
+
+</html>
